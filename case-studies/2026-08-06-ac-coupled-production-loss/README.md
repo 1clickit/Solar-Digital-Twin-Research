@@ -1,6 +1,10 @@
 # AC-coupled production-loss event on 2026-08-06
 
-This owner-authorized case study publishes a minimized, sanitized derivative of a privately retained forensic evidence package. It describes one production-loss event in a residential off-grid system without naming equipment manufacturers or product models.
+**Estimated AC-coupled solar output fell from about 2.9 kW to effectively zero for about eight minutes.** During that interval, recorded AC voltage and frequency stayed near nominal, and the battery was below the configured charge cutoff.
+
+This is one documented event in a recurring pattern of solar-production dropouts in a residential off-grid system. The event gives us a starting point for comparing other dropouts, checking whether they share the same signature, and deciding what to measure in the next test. See [what the monitoring records](#what-the-monitoring-records) for the signals available for comparison.
+
+This owner-authorized case study publishes a minimized, sanitized derivative of the privately retained evidence.
 
 ## Context and anonymity limit
 
@@ -52,6 +56,16 @@ The following remain hypotheses or open questions, not findings:
 - an interaction among control thresholds, loads, generation and battery behavior.
 
 No component defect, manufacturer responsibility or root cause is established by this event alone.
+
+## What the monitoring records
+
+The monitoring system brings together measurements and equipment reports on a common timeline. Each source has its own cadence and timing limits.
+
+- **Independent AC measurements** track voltage, frequency, current, real power, and power factor. The electrical extract includes sample-quality flags and a calculated estimate of total AC-coupled power.
+- **Inverter telemetry** reports production, operating state, and fault and warning codes. Retained settings provide context for interpreting the event.
+- **Battery monitoring** reports voltage, current, power, and state of charge, which helps show how the battery responded around a dropout.
+
+If another parameter or event window would help test an explanation, tell us what signal, timing, and measurement resolution you’d need. Where records are available, we can query those channels and share a sanitized extract and a parameter list.
 
 ## Published files
 
