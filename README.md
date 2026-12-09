@@ -209,6 +209,7 @@ The linked documents present methods and engineering questions without exposing 
 - [Daily operations and evidence workflow](DAILY-OPERATIONS.md) — collection cadence, time bases, and event reconstruction.
 - [CP-100 data recovery and optical capture](CP100-CAPTURE-AND-DATA-ACCESS.md) — demonstrated results and the case for direct read-only access.
 - [Engineering and measurement gaps](ENGINEERING-GAPS.md) — artificial-grid waveform quality, excess-energy handling, and evidence needed.
+- [Sanitized single-event case study](case-studies/2026-08-06-ac-coupled-production-loss/) — owner-authorized, manufacturer-neutral derived measurements and forensic findings for one AC-coupled production-loss event.
 - [Publication manifest](PUBLICATION-MANIFEST.md) — the scope, provenance, and limits of the published code examples.
 
 The `src/` and `tests/` directories contain a **limited, previously reviewed reference-code subset** demonstrating acquisition timing and deterministic identifiers. They are not the complete operating collectors or a deployable installation.
