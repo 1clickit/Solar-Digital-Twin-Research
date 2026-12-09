@@ -1,8 +1,8 @@
 # AC-coupled production-loss event on 2026-08-06
 
-**Estimated AC-coupled solar output fell from about 2.9 kW to effectively zero for about eight minutes.** During that interval, recorded AC voltage and frequency stayed near nominal, and the battery was below the configured charge cutoff.
-
-This is one documented event in a recurring pattern of solar-production dropouts in a residential off-grid system. The operator estimates that output during affected periods can be roughly 40–60% below expected production. The event gives us a starting point for comparing other dropouts, checking whether they share the same signature, and deciding what to measure in the next test. See [what the monitoring records](#what-the-monitoring-records) for the signals available for comparison.
+- **What happened.** Estimated AC-coupled solar output fell from about 2.9 kW to effectively zero in roughly two seconds and stayed near zero for about eight minutes. Recorded AC voltage and frequency stayed near nominal, and the battery was below the configured charge cutoff.
+- **Broader impact.** This is one of many documented dropouts in a residential off-grid system. The system owner estimates that overall solar production is roughly **40–60% below expectations**.
+- **What would you measure next?** Which signals would you capture together, and at what time resolution, to determine what happened first and test whether other dropouts follow the same sequence? See [what the monitoring records](#what-the-monitoring-records) for the signals available for comparison.
 
 This owner-authorized case study publishes a minimized, sanitized derivative of the privately retained evidence.
 
