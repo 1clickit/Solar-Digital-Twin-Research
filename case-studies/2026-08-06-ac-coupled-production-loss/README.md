@@ -2,7 +2,7 @@
 
 **Estimated AC-coupled solar output fell from about 2.9 kW to effectively zero for about eight minutes.** During that interval, recorded AC voltage and frequency stayed near nominal, and the battery was below the configured charge cutoff.
 
-This is one documented event in a recurring pattern of solar-production dropouts in a residential off-grid system. The event gives us a starting point for comparing other dropouts, checking whether they share the same signature, and deciding what to measure in the next test. See [what the monitoring records](#what-the-monitoring-records) for the signals available for comparison.
+This is one documented event in a recurring pattern of solar-production dropouts in a residential off-grid system. The operator estimates that output during affected periods can be roughly 40–60% below expected production. The event gives us a starting point for comparing other dropouts, checking whether they share the same signature, and deciding what to measure in the next test. See [what the monitoring records](#what-the-monitoring-records) for the signals available for comparison.
 
 This owner-authorized case study publishes a minimized, sanitized derivative of the privately retained evidence.
 
@@ -59,7 +59,7 @@ No component defect, manufacturer responsibility or root cause is established by
 
 ## What the monitoring records
 
-The monitoring system brings together measurements and equipment reports on a common timeline. Each source has its own cadence and timing limits.
+The monitoring system brings together measurements and equipment reports on a common timeline. Each source has its own cadence and timing limits. The project estimates that it records more than 3 million diagnostic values per day across its monitoring sources.
 
 - **Independent AC measurements** track voltage, frequency, current, real power, and power factor. The electrical extract includes sample-quality flags and a calculated estimate of total AC-coupled power.
 - **Inverter telemetry** reports production, operating state, and fault and warning codes. Retained settings provide context for interpreting the event.
