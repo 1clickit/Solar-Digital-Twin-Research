@@ -1,0 +1,9 @@
+timestamp_utc,source_category,ac_coupled_power_w,reported_ac_coupling_flow,battery_soc_pct,battery_voltage_v,battery_current_a,battery_power_w,status_text,fault_code,warning_code
+2026-08-06T15:17:40.000Z,device_reported_telemetry,2952.0,enabled,86.0,53.7,,,normal,0,0
+2026-08-06T15:21:36.042Z,battery_monitoring_service,,,88.0,53.5,28.2,1489,,,
+2026-08-06T15:21:41.000Z,device_reported_telemetry,0.0,disabled,86.0,53.4,,,normal,0,0
+2026-08-06T15:21:46.588Z,battery_monitoring_service,,,88.0,53.3,-25.6,-1366,,,
+2026-08-06T15:27:44.000Z,device_reported_telemetry,0.0,disabled,86.0,52.9,,,normal,0,0
+2026-08-06T15:31:44.000Z,device_reported_telemetry,442.0,enabled,86.0,52.8,,,normal,0,0
+2026-08-06T15:37:46.000Z,device_reported_telemetry,1379.0,enabled,86.0,52.9,,,normal,0,0
+2026-08-06T15:39:48.000Z,device_reported_telemetry,1534.0,enabled,86.0,53.0,,,normal,0,0
