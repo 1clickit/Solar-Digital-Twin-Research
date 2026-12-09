@@ -34,3 +34,19 @@ This code is **not** a complete data collector, operational source tree, support
 ## Known limits
 
 Public technical descriptions were derived from repository source and previously recorded forensic work. A fresh read-only check against the running installation has **not** yet established the present health or version of every source. Live deployment details and a broader safe code export may be considered separately.
+
+## Owner-authorized single-event case-study exception
+
+**Authorized:** 2026-12-08
+
+The owner separately authorized a narrow public release of minimized, sanitized evidence for one AC-coupled production-loss event:
+
+- [Case-study narrative and verification record](case-studies/2026-08-06-ac-coupled-production-loss/)
+- [Independent electrical measurement extract](case-studies/2026-08-06-ac-coupled-production-loss/electrical-measurements.csv)
+- [Corroborating context extract](case-studies/2026-08-06-ac-coupled-production-loss/corroborating-context.csv)
+- [Release manifest](case-studies/2026-08-06-ac-coupled-production-loss/RELEASE-MANIFEST.csv)
+
+This exception covers only the listed derived files. It does not publish the private source archive, raw API responses or JSON lines, original correspondence, the source PDF, private paths, network or site details, credentials, personal identifiers, equipment identifiers, manufacturer names or product model identifiers.
+
+The earlier exclusion of original and derivative forensic records remains controlling for all material not specifically listed above. The case-study README records transformations, exact exclusion categories, source verification, limitations and the distinction between observations and hypotheses.
+
